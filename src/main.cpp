@@ -66,10 +66,3 @@ int main() {
 
     return 0;
 }
-
-//mkdir build
-//cd build
-//cmake ..
-//make
-//./figures_program
-//./figures_tests
